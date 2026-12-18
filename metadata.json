@@ -1,0 +1,6 @@
+{
+  "name": "Saffron & Hearth — Restaurant Ordering",
+  "description": "Artisanal restaurant online ordering, live order tracking, and real-time kitchen manager dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
